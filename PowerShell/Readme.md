@@ -1,4 +1,4 @@
-# PowerShell Tatsuya Profile
+# PowerShell Profile
 
 You must select between Starship or Oh My Posh. (Can install both but use one at a time)
 
@@ -12,7 +12,7 @@ But Oh My Posh is very good too.
 
 Download and Install Starship
 
-(https://github.com/starship/starship)
+https://github.com/starship/starship  
 
 OR with winget
 
@@ -42,8 +42,6 @@ Extract the "Terminal-Icons.7z" contents to:
 ```powershell
 C:\Users\UserName\Documents\PowerShell\Modules
 ```
-
-
 
 ## Configure Profile
 
@@ -77,16 +75,12 @@ Invoke-Expression (&starship init powershell)
 ## oh-my-posh init pwsh --config "$env:POSH_THEMES_PATH/powerlevel10k_rainbow.omp.json" | Invoke-Expression
 ```
 
-
-
 ## Updating Modules
 
 ```powershell
 # Terminal Icons
 Update-Module Terminal-Icons
 ```
-
-
 
 ---
 
@@ -147,8 +141,6 @@ Robbyrussel					$env:POSH_THEMES_PATH\robbyrussell.omp.json
 Pararussel					$env:POSH_THEMES_PATH\pararussel.omp.json
 ```
 
-
-
 ## FastFetch
 
 FastFetch:
@@ -159,4 +151,3 @@ https://github.com/fastfetch-cli/fastfetch
 # FastFetch
 D:\Tools\FastFetch\fastfetch.exe --load-config D:\Tools\FastFetch\tatsuya.jsonc
 ```
-
