@@ -1,26 +1,32 @@
 # Themes for Sysadmins
+
 Customize your shells & terminals.
 
 ## Instructions
 
 ### **Fonts**
+
 This is a must to make sure the themes works as intended.  
 Install a NerdFont.  
 
 ## Multiports - Links
+
 Theme Ports for Terminal, Konsole, XRDB, Terminator, etc. Visit:  
 
-https://gogh.website/
-https://terminalthemes.com/
+https://gogh.website/  
 
-https://github.com/mbadolato/iTerm2-Color-Schemes
+https://terminalthemes.com/  
 
-https://windowsterminalthemes.dev/
-https://terminalsplash.com/
+https://github.com/mbadolato/iTerm2-Color-Schemes  
+
+https://windowsterminalthemes.dev/  
+
+https://terminalsplash.com/  
 
 ---
 
 ## Preview
+
 Kitty Portable with Nord Theme, Oh My ZSH with mikeh theme
 ![Linux](./linux/tmux/screenshot2.png?raw=true)   
 
