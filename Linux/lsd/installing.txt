@@ -1,0 +1,11 @@
+## Download
+wget https://github.com/lsd-rs/lsd/releases/download/v1.2.0/lsd-musl_1.2.0_amd64.deb
+
+## Install
+sudo dpkg -i lsd-musl_1.2.0_amd64.deb
+
+## To Uninstall
+sudo dpkg --remove lsd-musl
+
+## Repo on Github:
+https://github.com/Peltoche/lsd

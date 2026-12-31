@@ -1,0 +1,35 @@
+* Best ZSH Theme OhmyZSH.
+funky
+mikeh
+https://github.com/ohmyzsh/ohmyzsh
+
+* Best NerdFont
+<<<<<<< Updated upstream
+CaskaydiaCove NF (Caskaydia Cove Nerd Font Complete Windows Compatible.ttf)
+=======
+CaskaydiaCove
+GoogleSansCode
+Cousine
+Noto
+FiraCode
+>>>>>>> Stashed changes
+https://www.nerdfonts.com
+
+* Best Normal Font
+Cascadia Code PL
+https://github.com/microsoft/cascadia-code
+
+* Best Windows Terminal Theme
+Nord, Core2, Neutron, One Half Dark
+
+* Best POSH Themes
+agnoster
+powerlevel10k_rainbow
+nordtron
+tokyo
+tokyonight_storm
+uew
+darkblood
+di4am0nd
+wholespace
+clean-detailed

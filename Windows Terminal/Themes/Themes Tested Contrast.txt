@@ -1,0 +1,45 @@
+# Working Schemas Perfect
+Frappe (Top)
+rebecca
+Andromeda
+Core2
+Core2.1
+Dracula
+Neutron
+Serendipity Midnight
+OneStar
+tatsuya_term
+Glacier
+Rose Pine
+xcad_tdl
+Calamity
+Nocturnal Winter (I don't like it)
+Monokai Pro Octagon (I don't like it)
+Oceanic-Next (I don't like it)
+PaulMillr (I don't like it, too dark)
+Pro (I don't like it, too dark, still better than PaulMillr)
+
+
+# Working Schemas Not Perfect but fine (readable)
+Nord
+Nord-Original
+Pandora
+Afterglow
+Vaughn
+Slate (I don't like it)
+
+# Nice but bad contrast
+Aurora Drift
+Catppuccin Frappe
+Catppuccin Mocha
+TokyoNight Storm (I don't like it)
+TokyoNight Moon (I don't like it)
+GitHub Light (I don't like it)
+The Matrix
+Vampire
+synthwave-everything
+
+
+# Very Bad Contrast
+Blue Pill
+

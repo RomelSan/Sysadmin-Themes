@@ -1,0 +1,16 @@
+Catppuccin Powerline Preset 
+
+By default this preset uses the Mocha flavour of Catppuccin, but you can specify any of the flavours by modifying the value of palette:
+
+    catppuccin_mocha
+    catppuccin_frappe
+    catppuccin_macchiato
+    catppuccin_latte
+
+The Ayu color palette is also included, in all three of its official flavors:
+
+    ayu_mirage
+    ayu_dark
+    ayu_light
+	
+	
