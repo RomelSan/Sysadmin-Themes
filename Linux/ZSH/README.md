@@ -2,37 +2,37 @@
 Preview - Kitty Portable with Nord theme, ZSH + Oh My ZSH with fino theme, tmux with Nord Theme, CascadiaCodePL font.  
 ![Demo 01](./screenshot.png?raw=true)  
 
-### **Install ZSH**
-```
+## **Install ZSH**
+```bash
 sudo apt install zsh
 ```
 ### **Add other complements**
-```
+```bash
 sudo apt install zsh-autosuggestions zsh-syntax-highlighting
 ```
 ### **Check Version**
-```
+```bash
 zsh --version
 ```
 should be 5.0.8 or more recent
 
 ### **Change Shell**
-```
+```bash
 chsh -s $(which zsh)
 ```
 or
-```
+```bash
 sudo usermod -s $(which zsh) <username>
 ```
-Then logout and loging, when asked select option **2** to generate default settings.
+Then log out and log in; when asked, select option **2** to generate default settings.
 
-# **Installing [Oh My ZSH](https://github.com/ohmyzsh/ohmyzsh)**
+## **Installing [Oh My ZSH](https://github.com/ohmyzsh/ohmyzsh)**
 ### **Install via Curl**
-```
+```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 ### **Or Install via Wget**
-```
+```bash
 sh -c "$(wget -O- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 ### **Selecting a Theme**

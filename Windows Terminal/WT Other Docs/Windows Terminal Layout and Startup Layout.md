@@ -4,7 +4,7 @@
 
 ### New Pane
 You can open a new pane either to the right using `alt + shift + =`, or to the bottom using `alt + shift + -`.  
-Note, the profile that opens in the new pane will always be the whatever you have set as your default profile.
+Note, the profile that opens in the new pane will always be whatever you have set as your default profile.
 
 ### Resize Pane
 To resize the panes, use `alt + shift + <arrow key>` to resize in the direction of the arrow key used.
@@ -19,10 +19,10 @@ Finally, to close a pane, you can use the `ctrl + shift + w` shortcut.
 
 ## Customize the start-up layout
 Installing Windows Terminal adds `wt` to the system path, so you can invoke it without having to specify the fully qualified path. On it's own, wt will start up a new instance of Windows Terminal, but it also has sub-commands for split-pane and new-tab, which allow you to set up the layout how you like.
-```
+```text
 -p	Profile
--h	Split Horizontally
--v	Split Vertically
+-H	Split Horizontally
+-V	Split Vertically
 -d	Starting Directory
 ```
 ex:  
@@ -41,5 +41,5 @@ But you can get around this using the `-d` flag for wt to specify the current di
 `wt -d .`
 
 ## Article
-https://endjin.com/blog/2020/05/5-tips-for-an-awesome-windows-terminal-experience  
-https://docs.microsoft.com/en-us/windows/terminal/command-line-arguments?tabs=windows
+* [5 tips for an awesome Windows Terminal experience](https://endjin.com/blog/2020/05/5-tips-for-an-awesome-windows-terminal-experience)
+* [Windows Terminal command line arguments](https://docs.microsoft.com/en-us/windows/terminal/command-line-arguments?tabs=windows)

@@ -22,7 +22,7 @@ Theme preview:
 ```
 
 ## Scheme
-```json
+```jsonc
         {
             "name": "Neutron",
             "black": "#23252b",

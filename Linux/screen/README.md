@@ -88,4 +88,4 @@ Below are the most basic steps for getting started with screen:
 4. Reattach to the screen session by typing `screen -r`.
 
 ## Credits
-https://linuxize.com/post/how-to-use-linux-screen/  
+* [How to Use Linux Screen (Linuxize)](https://linuxize.com/post/how-to-use-linux-screen/)

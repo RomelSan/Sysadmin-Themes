@@ -32,9 +32,9 @@ Copy the file **starship.toml** to
 # Terminal Icons (From Internet)
 Install-Module Terminal-Icons -Scope CurrentUser
 
-# Or via File
+# Or via File (download `Terminal-Icons.7z` from the official repo)
 $env:PSModulePath
-$ENV:PSModulePath.Split(";") 
+$ENV:PSModulePath.Split(";")
 ```
 
 Extract the "Terminal-Icons.7z" contents to:
@@ -148,6 +148,6 @@ FastFetch:
 https://github.com/fastfetch-cli/fastfetch
 
 ```powershell
-# FastFetch
+# FastFetch (example path & config; see FastFetch Themes/ for configs)
 D:\Tools\FastFetch\fastfetch.exe --load-config D:\Tools\FastFetch\tatsuya.jsonc
 ```

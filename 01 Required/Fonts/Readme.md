@@ -1,6 +1,6 @@
 # Fonts to Use
 
-I recommend to download the fonts:
+I recommend downloading these fonts:
 
 * CaskaydiaCove Nerd Font = CascadiaCode
 * Cousine = Courier New
@@ -21,27 +21,26 @@ Do this for normal font and mono version.
 
 Download Links:
 
-https://www.nerdfonts.com
-
-https://github.com/ryanoasis/nerd-fonts
+* [Nerd Fonts Website](https://www.nerdfonts.com)
+* [Nerd Fonts on GitHub](https://github.com/ryanoasis/nerd-fonts)
 
 ## Use the Fonts in IDE
 
-In settings you should add the NerdFont you want to use, for example in VSCode and Notepad++ :
+In settings you should add the NerdFont you want to use, for example VSCode and Notepad++ :
 
-* Visual Studio Code -> Settings
+* **Visual Studio Code** -> Settings
   'CaskaydiaCove Nerd Font', Consolas, 'Courier New', monospace
 
 ![vscode font](screenshots/vscodefont.png)
 
-* Notepad++ --> Settings --> Style Configurator
+* **Notepad++** --> Settings --> Style Configurator
   Cousine Nerd Font
 
 ![Default Style](screenshots/notepadpp1.png)
 
 ![Global override](screenshots/notepadpp2.png)
 
-* MarkText Editor
+* **MarkText Editor**
 
   ![MarkText](screenshots/MarkText.png)
 

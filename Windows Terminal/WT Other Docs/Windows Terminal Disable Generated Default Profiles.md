@@ -10,5 +10,6 @@
         "Windows.Terminal.Azure",
         "Windows.Terminal.Wsl",
         "Windows.Terminal.PowershellCore"
-    ],
+    ]
+}
 ```

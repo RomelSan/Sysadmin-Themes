@@ -1,7 +1,7 @@
 # Testing Themes and Fonts
 ## Printing color schema
-Use the file `screenshotTable.sh` in linux.
-```
+Use the file `screenshotTable.sh` in Linux.
+```bash
 chmod +x screenshotTable.sh
 ./screenshotTable.sh
 ```
@@ -22,16 +22,16 @@ top
 
 ## Test Extended Fonts
 Test fonts from NerdFonts or Powerline.  
-Use the file `test-fonts.sh` in linux.
-```
+Use the file `test-fonts.sh` in Linux.
+```bash
 chmod +x test-fonts.sh
 ./test-fonts.sh
 ```
 
 ## Check Linux Terminal
-Test red color (must be red):  
+Test red color in **Zsh** (must be red):  
 `print -P '%F{#ff0000}red%f'`  
-Check Colors (must return 256):  
+Check Colors in **Zsh** (must return 256):  
 `print $terminfo[colors]`  
 Check Locale (must have UTF-8):  
 `locale -a`

@@ -1,6 +1,9 @@
 ## Add Open Windows Terminal as Administrator to Context Menu
 
-To add or remove *Open Windows Terminal as administrator* to the context menu, follow these steps:
+> [!NOTE]
+> Ready-to-use registry files ([`Add-Terminal-Context.reg`](./Add-Terminal-Context.reg) and [`Remove-Terminal-Context.reg`](./Remove-Terminal-Context.reg)) are already included in this folder. You can run them directly instead of creating the `.reg` file manually below.
+
+To add or remove *Open Windows Terminal as administrator* to the context menu manually, follow these steps:
 
 1. Open Notepad on your computer.
 2. Paste the following text.
@@ -45,10 +48,11 @@ Windows Registry Editor Version 5.00
 ; 3 Item Shell - Windows PowerShell
 [HKEY_CLASSES_ROOT\Directory\Shell\OpenWTHereAsAdmin\shell\003flyout] 
 "MUIVerb"="Windows PowerShell" 
-"HasLUAShield"="" "Icon"="powershell.exe"
+"HasLUAShield"="" 
+"Icon"="powershell.exe"
 
 [HKEY_CLASSES_ROOT\Directory\Shell\OpenWTHereAsAdmin\shell\003flyout\command] 
-@="powershell.exe -WindowStyle Hidden \"Start-Process -Verb RunAs cmd.exe -ArgumentList @('/c','start wt.exe','-p','\"\"\"Windows PowerShell\"\"\"','-d','\"\"\"%1\"\"\"')\""
+@="powershell.exe -WindowStyle Hidden \"Start-Process -Verb RunAs cmd.exe -ArgumentList @('/c','start wt.exe','-p','\"\"\"Windows PowerShell\"\"\"','-d','\"\"\"%V\"\"\"')\""
 
 ; 4 Item Shell - Windows PowerShell
 [HKEY_CLASSES_ROOT\Directory\Shell\OpenWTHereAsAdmin\shell\004flyout]

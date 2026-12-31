@@ -12,7 +12,14 @@ Customize your shells & terminals.
 
 ## Instructions
 
-Navigate to the folder for the app you want to customize, read its README, and adjust the settings to your liking.
+Navigate to the folder for the app you want to customize, read its README, and adjust the settings to your liking:
+
+* [Fonts (`01 Required/Fonts`)](./01%20Required/Fonts/Readme.md)
+* [Kitty Portable](./Kitty/README.md)
+* [Linux — MOTD SSH](./Linux/motd%20ssh/MOTD%20Ubuntu.md) | [Screen](./Linux/screen/README.md) | [Tmux](./Linux/tmux/README.md) | [ZSH](./Linux/ZSH/README.md)
+* [PowerShell](./PowerShell/Readme.md) | [PSReadLine](./PowerShell/PSReadLine.md) | [Starship](./PowerShell/Starship/README.md) | [Terminal-Icons](./PowerShell/Add%20Icons%20to%20PowerShell/README.md)
+* [Windows Terminal](./Windows%20Terminal/README.md) | [Themes](./Windows%20Terminal/Themes/README.md) | [Shortcuts](./Windows%20Terminal/Windows%20Terminal%20Shortcuts.md)
+* [Testing Themes](./Testing%20Themes/README.md)
 
 ## Requirements
 

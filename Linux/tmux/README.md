@@ -37,9 +37,10 @@ Press Ctrl+B and other key to:
 * %: Create a horizontal split.
 * ": Create a vertical split.
 * H or Left Arrow: Move to the pane on the left.
-* I or Right Arrow: Move to the pane on the right.
+* L or Right Arrow: Move to the pane on the right.
 * J or Down Arrow: Move to the pane below.
 * K or Up Arrow: Move to the pane above.
+  *(Note: `H`, `J`, `K`, `L` require vi-style pane bindings in `~/.tmux.conf`; arrow keys work by default.)*
 * Q: Briefly show pane numbers.
 * O: Move through panes in order. Each press takes you to the next, until you loop through all of them.
 * }: Swap the position of the current pane with the next.
@@ -108,21 +109,21 @@ Check the file "Setup Tmux to open with panes.md".
 ---
 
 ## Article Credits
-https://www.howtogeek.com/671422/how-to-use-tmux-on-linux-and-why-its-better-than-screen/amp/
+* [How to Use tmux on Linux (and Why It's Better Than Screen)](https://www.howtogeek.com/671422/how-to-use-tmux-on-linux-and-why-its-better-than-screen/amp/)
 
 ## Resources
-https://github.com/jimeh/tmux-themepack  
-https://github.com/rothgar/awesome-tmux
+* [tmux-themepack](https://github.com/jimeh/tmux-themepack)
+* [awesome-tmux](https://github.com/rothgar/awesome-tmux)
 
 ---
 
 ## For Power Users
-## Plugins
-CPU Plugin: https://github.com/tmux-plugins/tmux-cpu  
-Prefix highlight: https://github.com/tmux-plugins/tmux-prefix-highlight  
+### Plugins
+* CPU Plugin: [tmux-cpu](https://github.com/tmux-plugins/tmux-cpu)
+* Prefix highlight: [tmux-prefix-highlight](https://github.com/tmux-plugins/tmux-prefix-highlight)
 
-## Powerline for Tmux
-.Tmux: https://github.com/gpakosz/.tmux  
+### Powerline for Tmux
+* .Tmux: [gpakosz/.tmux](https://github.com/gpakosz/.tmux)
 
-## Themes for Powerline
-Tmux Powerline Theme: https://github.com/wfxr/tmux-power
+### Themes for Powerline
+* Tmux Powerline Theme: [tmux-power](https://github.com/wfxr/tmux-power)

@@ -3,7 +3,7 @@ Theme preview:
 ![Demo 01](./retro.png?raw=true)
 
 ## List Entry
-```
+```json
 {
     "name": "Command Prompt Retro",
     "commandline": "cmd.exe",
@@ -19,7 +19,7 @@ Theme preview:
 ```
 
 ## Scheme
-```
+```json
 {
     "name": "Retro",
     "background": "#000000",
@@ -41,5 +41,5 @@ Theme preview:
     "white": "#00ff00",
     "yellow": "#00ff00",
     "theme": "dark"
-} ,
+},
 ```

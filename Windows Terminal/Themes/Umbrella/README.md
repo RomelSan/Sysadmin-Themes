@@ -4,7 +4,7 @@ Theme preview:
 ![Demo 01](./screens/ScreenDemo01.gif?raw=true)
 
 ## List Entry
-```
+```jsonc
 {
     "name": "Command Prompt Umbrella",
     "commandline": "cmd.exe",
@@ -30,7 +30,7 @@ Don't forget to replace the paths in:
 `"icon" : "D:\\Tools\\WT-Theme\\Umbrella.ico",`
 
 ## Scheme
-```
+```json
 {
     "name": "Umbrella",
     "background": "#282727",

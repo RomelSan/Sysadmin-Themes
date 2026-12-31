@@ -10,6 +10,6 @@ For Windows Terminal.
 
 3. Copy `terminal.ico` to `%LOCALAPPDATA%\Microsoft\WindowsApps\`.
 
-4. Run or Doble Click `# install-open-here.reg`
+4. Run or Double Click `# install-open-here.reg`
 
 To uninstall just run: "`# remove-wt-cmd-prompt-combined.reg`"

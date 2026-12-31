@@ -17,7 +17,7 @@ Press Alt + Shift + D to duplicate and split the pane.
 The active pane is split in two along the longest axis each time it is used
 
 ## Close
-To close the active pane or tab, press Alt + Shift + W or enter the terminal’s standard exit command (usually exit).
+To close the active pane or tab, press Ctrl + Shift + W or enter the terminal’s standard exit command (usually `exit`).
 
 ## Text Size
 The text size of the active terminal can be resized with Ctrl + + and Ctrl + -.  

@@ -24,7 +24,7 @@ Theme preview:
 ```
 
 ## Scheme
-```json
+```jsonc
         {
             "name": "Elementary",
             "black": "#242424",
