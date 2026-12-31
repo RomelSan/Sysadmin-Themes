@@ -25,31 +25,25 @@ https://www.nerdfonts.com
 
 https://github.com/ryanoasis/nerd-fonts
 
-
-
 ## Use the Fonts in IDE
 
 In settings you should add the NerdFont you want to use, for example in VSCode and Notepad++ :
 
 * Visual Studio Code -> Settings
-'CaskaydiaCove Nerd Font', Consolas, 'Courier New', monospace
+  'CaskaydiaCove Nerd Font', Consolas, 'Courier New', monospace
 
 ![vscode font](screenshots/vscodefont.png)
 
 * Notepad++ --> Settings --> Style Configurator
-Cousine Nerd Font
+  Cousine Nerd Font
 
 ![Default Style](screenshots/notepadpp1.png)
 
-
-
 ![Global override](screenshots/notepadpp2.png)
-
-
 
 * MarkText Editor
 
-  ![MarkText](screenshots\MarkText.png)
+  ![MarkText](screenshots/MarkText.png)
 
 ## Putty and Kitty
 
